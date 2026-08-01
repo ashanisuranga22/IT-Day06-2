@@ -71,18 +71,26 @@
 
 //document.write("<h2>Hello World</h2>");
 
-console.log(document.title);
+// console.log(document.title);
 
-let Heading = document.getElementById("Heading");
-//Heading.innerText = "Ashan";
-//console.log(Heading);
+// let Heading = document.getElementById("Heading");
+// //Heading.innerText = "Ashan";
+// //console.log(Heading);
 
-let number = 0;
-function increasevalue(){
-  Heading.innerText = "Ashan"+(++number);
-  console.log("Clicked");
-}
+// let number = 0;
+// function increasevalue(){
+//   Heading.innerText = "Ashan"+(++number);
+//   console.log("Clicked");
+// }
 
-function decreasevalue(){
-  Heading.innerText = "Ashan"+(--number);
+// function decreasevalue(){
+//   Heading.innerText = "Ashan"+(--number);
+// }
+
+function changeHeading(){
+  let txtInput = document.getElementById("inputText");
+  let userInput = txtInput.value;
+  console.log(userInput);
+  let heading = document.getElementById("Heading");
+  heading.innerText = userInput;
 }
