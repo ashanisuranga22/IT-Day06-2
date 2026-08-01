@@ -77,7 +77,12 @@ let Heading = document.getElementById("Heading");
 //Heading.innerText = "Ashan";
 //console.log(Heading);
 
-function changeHeading(){
-  Heading.innerText = "Ashan";
+let number = 0;
+function increasevalue(){
+  Heading.innerText = "Ashan"+(++number);
   console.log("Clicked");
+}
+
+function decreasevalue(){
+  Heading.innerText = "Ashan"+(--number);
 }
