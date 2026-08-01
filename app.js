@@ -94,3 +94,16 @@ function changeHeading(){
   let heading = document.getElementById("Heading");
   heading.innerText = userInput;
 }
+
+function btnSumOnAction(){
+  let input01 = document.getElementById("txtInput01").value;
+  let input02 = document.getElementById("txtInput02").value;
+
+  let Sum = Number(input01) + Number(input02);
+
+  document.getElementById("Heading").innerText="SUM: " + Sum;
+
+  console.log(input01);
+  console.log(input02);
+  console.log(Sum);
+}
