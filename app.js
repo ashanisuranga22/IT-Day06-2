@@ -24,44 +24,60 @@
 
 // console.log(customer2);
 
-let customer2 = {
-  Name: "Kasun",
-  Age: 20,
-  Address: "Galle",
-  Salary: 50000,
-  items: [
-    {
-      id: 1,
-      name: "item1",
-      price: 1000
-    },
+// let customer2 = {
+//   Name: "Kasun",
+//   Age: 20,
+//   Address: "Galle",
+//   Salary: 50000,
+//   items: [
+//     {
+//       id: 1,
+//       name: "item1",
+//       price: 1000
+//     },
 
-    {
-      id: 2,
-      name: "item2",
-      price: 2000
-    },
+//     {
+//       id: 2,
+//       name: "item2",
+//       price: 2000
+//     },
 
-    {
-      id: 3,
-      name: "item3",
-      price: 3000
-    }
-  ],
+//     {
+//       id: 3,
+//       name: "item3",
+//       price: 3000
+//     }
+//   ],
 
-  father: {
-    name: "Sunil",
-    age: 50,
-    address: "Galle"
+//   father: {
+//     name: "Sunil",
+//     age: 50,
+//     address: "Galle"
 
-  }
-};
+//   }
+// };
 
 
 
-console.log(customer2.Name);
-console.log(customer2.Age);
-console.log(customer2.Address);
-console.log(customer2.Salary);
-console.log(customer2.items[2].name);
-console.log(customer2.father.name);
+// console.log(customer2.Name);
+// console.log(customer2.Age);
+// console.log(customer2.Address);
+// console.log(customer2.Salary);
+// console.log(customer2.items[2].name);
+// console.log(customer2.father.name);
+
+
+//DOM MANIPUATION
+
+//document.write("<h2>Hello World</h2>");
+
+console.log(document.title);
+
+let Heading = document.getElementById("Heading");
+//Heading.innerText = "Ashan";
+//console.log(Heading);
+
+function changeHeading(){
+  Heading.innerText = "Ashan";
+  console.log("Clicked");
+}
