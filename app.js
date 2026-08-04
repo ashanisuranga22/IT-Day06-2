@@ -39,7 +39,7 @@
 //     {
 //       id: 2,
 //       name: "item2",
-//       price: 2000
+//       pricfe: 2000
 //     },
 
 //     {
@@ -87,23 +87,26 @@
 //   Heading.innerText = "Ashan"+(--number);
 // }
 
-function changeHeading(){
-  let txtInput = document.getElementById("inputText");
-  let userInput = txtInput.value;
-  console.log(userInput);
-  let heading = document.getElementById("Heading");
-  heading.innerText = userInput;
-}
+// 
+let CustomerList = [];
 
-function btnSumOnAction(){
-  let input01 = document.getElementById("txtInput01").value;
-  let input02 = document.getElementById("txtInput02").value;
+function btnAddCustomerOnAction(){
+  let txtName = document.getElementById("txtName").value;
+  let txtAge = document.getElementById("txtAge").value;
+  let txtAddress = document.getElementById("txtAddress").value;
+  let txtSalary = document.getElementById("txtSalary").value;
+  let txtEmail = document.getElementById("txtEmail").value;
 
-  let Sum = Number(input01) + Number(input02);
 
-  document.getElementById("Heading").innerText="SUM: " + Sum;
+  let Customer = {
+    Name: txtName,
+    Age: txtAge,
+    Address: txtAddress,
+    Salary: txtSalary,
+    Email: txtEmail
+  }
+  
+  CustomerList.push(Customer);
 
-  console.log(input01);
-  console.log(input02);
-  console.log(Sum);
+  console.log(CustomerList);
 }
