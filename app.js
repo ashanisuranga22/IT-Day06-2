@@ -91,19 +91,42 @@
 let CustomerList = [];
 
 function btnAddCustomerOnAction(){
+    let txtName = document.getElementById("txtName").value;
+    let txtAddress = document.getElementById("txtAddress").value;
+    let txtAge = document.getElementById("txtAge").value;
+    let txtEmail = document.getElementById("txtEmail").value;
+    let txtSalary = document.getElementById("txtSalary").value;
 
+    let customer={
+        name:txtName,
+        address:txtAddress,
+        age:txtAge,
+        email:txtEmail,
+        salary:txtSalary
+
+    };
+    CustomerList.push(customer);
+    loadTable();
+
+    
 }
 
 function loadTable(){
   let tblCustomers = document.getElementById("tblCustomers");
 
-  tblCustomers.innerHTML += `<tr>
-                <td>Ashan</td>
-                <td>Wariyapola</td>
-                <td>23</td>
-                <td>ashan@example.com</td>
-                <td>50000</td>
-            </tr>`
+  let body = "";
+
+  for(let i=0; i < CustomerList.length;i++){
+                body += `<tr>
+                <td>${CustomerList[i].name}</td>
+                <td>${CustomerList[i].address}</td>
+                <td>${CustomerList[i].age}</td>
+                <td>${CustomerList[i].email}</td>
+                <td>${CustomerList[i].salary}</td>
+            </tr>`;      
+  }
+  tblCustomers.innerHTML = body;
+            
 
     console.log(tblCustomers);
 }
