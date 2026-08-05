@@ -91,22 +91,19 @@
 let CustomerList = [];
 
 function btnAddCustomerOnAction(){
-  let txtName = document.getElementById("txtName").value;
-  let txtAge = document.getElementById("txtAge").value;
-  let txtAddress = document.getElementById("txtAddress").value;
-  let txtSalary = document.getElementById("txtSalary").value;
-  let txtEmail = document.getElementById("txtEmail").value;
 
+}
 
-  let Customer = {
-    Name: txtName,
-    Age: txtAge,
-    Address: txtAddress,
-    Salary: txtSalary,
-    Email: txtEmail
-  }
-  
-  CustomerList.push(Customer);
+function loadTable(){
+  let tblCustomers = document.getElementById("tblCustomers");
 
-  console.log(CustomerList);
+  tblCustomers.innerHTML += `<tr>
+                <td>Ashan</td>
+                <td>Wariyapola</td>
+                <td>23</td>
+                <td>ashan@example.com</td>
+                <td>50000</td>
+            </tr>`
+
+    console.log(tblCustomers);
 }
